@@ -1,0 +1,10 @@
+uid,accountid,amountnum,date,original_description,transactionid,accountType,settlement
+cu-demo-001,acct-1001-cc,6.75,2026-07-05,STARBUCKS STORE 08321 SEATTLE WA,txn-0001,creditCard,debit
+cu-demo-001,acct-1001-cc,42.18,2026-06-28,AMZN MKTP US*RT49K2 AMZN.COM/BILL WA,txn-0002,creditCard,debit
+cu-demo-001,acct-1001-chk,51.40,2026-07-12,SHELL OIL 57442100 HOUSTON TX,txn-0003,checking,debit
+cu-demo-001,acct-1001-chk,2450.00,2026-05-15,PAYROLL DEPOSIT ACME CORP DIRECT DEP,txn-0004,checking,credit
+cu-demo-002,acct-1002-chk,88.32,2026-07-10,WHOLEFDS MKT 10345 AUSTIN TX,txn-0005,checking,debit
+cu-demo-002,acct-1002-chk,15.49,2026-06-20,NETFLIX.COM 8887638840 CA,txn-0006,checking,debit
+cu-demo-002,acct-1002-sav,200.00,2026-07-01,TRANSFER TO SAVINGS ACCOUNT,txn-0007,savings,debit
+cu-demo-003,acct-1003-cc,23.60,2026-07-08,UBER TRIP HELP.UBER.COM CA,txn-0008,creditCard,debit
+cu-demo-003,acct-1003-cc,476.20,2026-06-30,DELTA AIR LINES 00623451 ATL GA,txn-0009,creditCard,debit

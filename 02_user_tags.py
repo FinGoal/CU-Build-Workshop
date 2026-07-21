@@ -1,4 +1,4 @@
-"""Demo 2 — User tagging: /users/{id}/sync then read tags from /users/{id}.
+"""Demo 2 — User tagging: read a user's tags from /users/{id}.
 
 Tagging runs in batches twice daily and only uses transactions from the last 90
 days, so an empty tags list right after enrichment is normal.
@@ -69,10 +69,6 @@ def main():
     if tenant_id:
         print(f"  tenant: {tenant_id}")
     user_id = choose_user_id()
-
-    print_header(f"Triggering tag update (GET /v3/users/{user_id}/sync)")
-    resp = requests.get(f"{base_url}/v3/users/{user_id}/sync", headers=auth_headers(token))
-    print(f"  {resp.status_code}: {'sync triggered' if resp.status_code == 200 else resp.text}")
 
     print_header(f"Fetching tags (GET /v3/users/{user_id})")
     print_user(fetch_user(base_url, token, user_id))
